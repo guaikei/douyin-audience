@@ -6,6 +6,11 @@ name: douyin-audience
 description: 抖音受众数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音受众数据｜粉丝数据·达人受众·评论者受众·按需取回"
+display_name_en: "Douyin Audience"
+description_zh: "抖音受众数据所需的公开数据（只读）：关键词搜索按 --keyword 返回作品列表并附作者信息字段；用户/达人搜索返回用户列表（sec_uid、nickname、avatar、fans 与 author_url），fans 为账号粉丝数字段；博主作品命令加 --limit 0 可只取粉丝数/获赞数等互动数据；作品详情返回单条作品对象；评论命令返回评论文本与评论者字段；热榜返回实时热点榜单。输出结构化 JSON，stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。用户/达人搜索不支持粉丝量与认证类型筛选。按量 Token 单次最多 10000 条，包月视频搜索/用户搜索/作品 ≤30、评论 ≤50，详情与热榜无此条数限制，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。适用于粉丝与达人受众整理、评论者洞察、公域获客与需求挖掘（search→comment）。"
+description_en: "Read-only Douyin audience data: keyword search takes --keyword and returns posts with author fields; user/creator search returns a user list (sec_uid, nickname, avatar, fans and author_url), where fans is the account follower count. Posts with --limit 0 returns only follower and like counts; post detail returns a single post object; the comments command returns comment text and commenter fields; the trending command returns a real-time hot list. Output is structured JSON, stdout pure, logs to stderr. No login, posting, liking or commenting. User/creator search does not support filtering by follower count or verification type. Pay-per-use up to 10000 rows per call; monthly plan limits video search, user search and creator posts to 30 and comments to 50, with no row limit for detail and trending, returning PLAN_LIMIT (exit code 1) when exceeded. Do not retry with the same parameters. For audience profiling, commenter insights and customer acquisition (search to comment)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
